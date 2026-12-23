@@ -1,0 +1,20 @@
+{
+  "source": "https://pokeapi.co/api/v2",
+  "endpoints": [
+    "/pokemon/{id}",
+    "/pokemon-species/{id}"
+  ],
+  "first_id": 1,
+  "last_id": 493,
+  "pause_sec": 0.5,
+  "timeout_sec": 30,
+  "started_at_utc": "2026-12-23T08:03:20+00:00",
+  "finished_at_utc": "2026-12-23T08:34:40+00:00",
+  "ids_requested": 493,
+  "rows_saved": 492,
+  "failed_ids": [
+    381
+  ],
+  "requests_total": 989,
+  "requests_failed": 4
+}
