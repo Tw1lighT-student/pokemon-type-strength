@@ -1,0 +1,115 @@
+{
+  "input_file": "pokemon_raw_20261223_083518.csv",
+  "input_rows": 493,
+  "output_rows": 493,
+  "raw_diagnostics": {
+    "rows": 493,
+    "missing_by_column": {
+      "type_2": 258
+    },
+    "exact_duplicates": 0,
+    "duplicated_ids": 0,
+    "duplicated_names": 0,
+    "non_default_forms": 0,
+    "stats_outside_1_255": 0,
+    "zero_height_or_weight": 0,
+    "unknown_type_1": 0,
+    "legendary": 26,
+    "mythical": 9,
+    "generations": {
+      "generation-i": 151,
+      "generation-ii": 100,
+      "generation-iii": 135,
+      "generation-iv": 107
+    }
+  },
+  "extremes": {
+    "hp": {
+      "min": "shedinja = 1",
+      "max": "blissey = 255"
+    },
+    "attack": {
+      "min": "chansey = 5",
+      "max": "rampardos = 165"
+    },
+    "defense": {
+      "min": "chansey = 5",
+      "max": "shuckle = 230"
+    },
+    "special_attack": {
+      "min": "shuckle = 10",
+      "max": "mewtwo = 154"
+    },
+    "special_defense": {
+      "min": "caterpie = 20",
+      "max": "shuckle = 230"
+    },
+    "speed": {
+      "min": "shuckle = 5",
+      "max": "ninjask = 160"
+    },
+    "base_stat_total": {
+      "min": "sunkern = 180",
+      "max": "arceus = 720"
+    }
+  },
+  "outliers": {
+    "bst_iqr_bounds": [
+      57.5,
+      757.5
+    ],
+    "bst_iqr_outliers": [],
+    "stats_far_outliers_3iqr": {
+      "hp": [
+        "chansey",
+        "wobbuffet",
+        "blissey"
+      ],
+      "defense": [
+        "steelix",
+        "shuckle",
+        "regirock"
+      ],
+      "special_defense": [
+        "shuckle",
+        "regice"
+      ]
+    },
+    "bst_median_special": 600.0,
+    "bst_median_regular": 410.0,
+    "type_1_counts": {
+      "water": 83,
+      "normal": 72,
+      "grass": 46,
+      "bug": 42,
+      "fire": 31,
+      "psychic": 30,
+      "rock": 27,
+      "electric": 26,
+      "poison": 24,
+      "ground": 21,
+      "ice": 15,
+      "fighting": 15,
+      "steel": 14,
+      "ghost": 14,
+      "dragon": 13,
+      "dark": 12,
+      "fairy": 8
+    }
+  },
+  "base_stat_total": {
+    "min": 180,
+    "median": 420.0,
+    "max": 720
+  },
+  "checks_passed": [
+    "rows_kept_at_least_95_percent",
+    "id_not_null_and_unique",
+    "name_unique",
+    "critical_fields_not_null",
+    "stats_within_1_255",
+    "known_types_and_type_2_differs",
+    "generation_matches_id_range",
+    "height_and_weight_positive"
+  ]
+}

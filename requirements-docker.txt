@@ -1,0 +1,3 @@
+# Зависимости контейнера: только то, что нужно src/collect.py и src/clean.py
+pandas==2.2.3
+requests==2.32.3
