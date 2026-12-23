@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Секреты (в этом проекте не нужны, но на всякий случай)
+.env
+
+# Кэш сырых ответов API (ДЗ 2): большой, пересобирается скриптом
+data/raw/cache/
+
+# macOS
+.DS_Store

@@ -1,0 +1,11 @@
+id,name,is_default,height,weight,base_experience,type_1,type_2,hp,attack,defense,special-attack,special-defense,speed
+1,bulbasaur,True,7,69,64,grass,poison,45,49,49,65,65,45
+2,ivysaur,True,10,130,142,grass,poison,60,62,63,80,80,60
+3,venusaur,True,20,1000,236,grass,poison,80,82,83,100,100,80
+4,charmander,True,6,85,62,fire,,39,52,43,60,50,65
+5,charmeleon,True,11,190,142,fire,,58,64,58,80,65,80
+6,charizard,True,17,905,240,fire,flying,78,84,78,109,85,100
+7,squirtle,True,5,90,63,water,,44,48,65,50,64,43
+8,wartortle,True,10,225,142,water,,59,63,80,65,80,58
+9,blastoise,True,16,855,239,water,,79,83,100,85,105,78
+10,caterpie,True,3,29,39,bug,,45,30,35,20,20,45
